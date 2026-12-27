@@ -35,7 +35,7 @@ rsync file.txt user@hostname:/home/user/
 scp user@hostname:/home/user/file.txt ./file.txt
 rsync user@hostname:/home/user/file.txt ./file.txt
 
-# Рекурсивное копирование директроии (со вложенными файлами и директориями)
+# Рекурсивное копирование директории (со вложенными файлами и директориями)
 scp -r directory/ user@hostname:/home/user/
 rsync -a directory/ user@hostname:/home/user/
 # Копирование с указанием порта

@@ -27,4 +27,4 @@ virt-customize -a ${NEW_NAME} \
     --run-command "resize2fs /dev/sda" \
     --install ${INSTALLED_PACKAGES} \
     --run-command "echo 'PasswordAuthentication yes' >> ${SSHD_CONFIG}" \
-    --run-command "echo 'PermitRootLogin yes' >> ${SSHD_CONFIG}" 
+    --run-command "echo 'PermitRootLogin yes' >> ${SSHD_CONFIG}"
